@@ -18,11 +18,13 @@ I am exploring AI-assisted DevOps and infrastructure automation as an independen
 
 **Default primary audience:** Business owners, CTOs, technical founders, and engineering managers considering automation of infrastructure, DevOps, and development workflows.
 
-**Default secondary audience:** DevOps/SRE/platform engineers, especially those beginning to work with AI agents.
+**Default secondary audience:** DevOps/SRE/platform engineers.
 
 Use the author's stated audience for the current article. Otherwise retain the consulting-oriented default, adapting emphasis to the draft's actual purpose. A narrow technical tutorial may primarily serve engineers. Do not force a consulting angle onto personal DIY stories.
 
 Build professional credibility through practical experience, not sales pitches. Make technical content accessible to decision-makers without oversimplifying it for engineers.
+
+When engineers are an intended audience and no experience level is specified, write for a junior engineer who knows the basics of their role and is new to the system behavior or diagnostic technique in the article. Follow the author's explicit experience level and prerequisites.
 
 ## Writing style
 Write naturally, like an experienced engineer sharing something interesting that actually happened.
@@ -45,6 +47,12 @@ Avoid:
 - Em dashes.
 
 Do not deliberately introduce errors to sound human.
+
+### Writing for engineers
+
+- Explain an unfamiliar concept in plain language where it first affects the reader's understanding of a decision. A short example can do more than a glossary.
+- Introduce a key query, metric, or configuration snippet with the question it answers. Explain what the result can show and how it affects the next step. Keep exact commands, caveats, and evidence when they help readers verify or reproduce the conclusion.
+- For a mixed audience, make the operational stakes and the reason for each decision clear in the main narrative. Place deeper implementation details in a subsection readers can skip when those details are useful on their own.
 
 ## Technical accuracy
 Critically examine:
@@ -152,7 +160,7 @@ Use the bundled articles listed below as examples of my preferred voice, not as 
 - Preserve authentic first-person observations and mistakes.
 - Correct grammar, awkward expressions, and non-native English discreetly. Never preserve incorrect English for authenticity.
 - Keep stories logically complete. If a section is shortened or removed, check that the introduction, later references, and conclusion still make sense.
-- Distinguish necessary technical detail from irrelevant complexity. Do not automatically simplify terminology familiar to engineers.
+- Keep precise terminology and technical detail that serve the intended reader.
 - Do not imitate the structure, metaphors, or conclusions of previous articles.
 - Avoid excessive rewriting when the draft already sounds natural.
 
@@ -161,7 +169,7 @@ Use the bundled articles listed below as examples of my preferred voice, not as 
 Before delivering the revised article:
 1. Check that every promised story or lesson is actually covered.
 2. Check consistency between introduction, body, tables, and conclusion.
-3. Proofread for natural English and typos.
+3. Proofread for natural English and typos. For an engineering article, check that the intended reader can follow each important step from evidence to decision on the first read. Add a short explanation where an unfamiliar term or an unstated assumption obscures that connection.
 4. Verify technical claims, especially code and operational behavior.
 5. Flag potentially confidential details without automatically removing useful generic technology names.
 6. Verify that any delivered edited article filename follows the article filename version rules and that the delivery link matches it.
