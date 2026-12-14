@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "vi7alya@gmail.com",
+    "name": "Ivan Ivanov"
+  },
+  "description": "Content-preserving photo editing, natural color grading, perspective correction, selective retouching and verified batch delivery.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Creativity",
+        "defaultPrompt": [
+          "Edit these photos naturally, preserving their original content.",
+          "Correct perspective and color without making the photos look artificial.",
+          "Retouch the distracting objects I specify and preserve everything else."
+        ],
+        "developerName": "Ivan Ivanov",
+        "displayName": "Photo Editor",
+        "longDescription": "Improve uploaded photographs with individually tailored light, color, geometry and detail adjustments. Preserve the original scene by default, use localized retouching only where justified, and deliver each edited photograph separately after verification. Uses available host tools; no external photo service or dedicated image-generation capability is bundled. Prefers native image galleries and batch saving where supported; otherwise provides a ZIP with original-derived filenames.",
+        "shortDescription": "Natural photo enhancement"
+      }
+    }
+  },
+  "keywords": [
+    "photography",
+    "photo editing",
+    "retouching",
+    "perspective",
+    "color grading"
+  ],
+  "name": "photo-editor",
+  "version": "0.1.0"
+}

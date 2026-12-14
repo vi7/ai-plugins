@@ -1,0 +1,32 @@
+{
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Creativity",
+    "defaultPrompt": [
+      "Edit these photos naturally, preserving their original content.",
+      "Correct perspective and color without making the photos look artificial.",
+      "Retouch the distracting objects I specify and preserve everything else."
+    ],
+    "developerName": "Ivan Ivanov",
+    "displayName": "Photo Editor",
+    "longDescription": "Improve uploaded photographs with individually tailored light, color, geometry and detail adjustments. Preserve the original scene by default, use localized retouching only where justified, and deliver each edited photograph separately after verification. Uses available host tools; no external photo service or dedicated image-generation capability is bundled. Prefers native image galleries and batch saving where supported; otherwise provides a ZIP with original-derived filenames.",
+    "shortDescription": "Natural photo enhancement"
+  },
+  "name": "photo-editor",
+  "version": "0.1.0",
+  "description": "Content-preserving photo editing, natural color grading, perspective correction, selective retouching and verified batch delivery.",
+  "author": {
+    "name": "Ivan Ivanov",
+    "email": "vi7alya@gmail.com"
+  },
+  "keywords": [
+    "photography",
+    "photo editing",
+    "retouching",
+    "perspective",
+    "color grading"
+  ],
+  "skills": "./skills"
+}
